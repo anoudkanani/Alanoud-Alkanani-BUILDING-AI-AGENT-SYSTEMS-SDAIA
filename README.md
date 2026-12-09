@@ -25,15 +25,12 @@ Developed as part of **SDAIA Academy's "Building AI Agent Systems" (AE-203)** tr
 - [Acknowledgments](#acknowledgments)
 
 ---
-
 ## Overview
-
 **Wasil (واصل)** is an AI-powered passenger support assistant built for **Darb**, a fictional public transportation authority. It streamlines commuter interactions by unifying real-time trip lookups, complaint registration, and policy question answering into a single conversational interface.
 
 Created within **SDAIA Academy's Building AI Agent Systems (AE-203)** training program, the project demonstrates how to design and deploy reliable, bounded AI agents capable of structured data extraction, external tool invocation, and grounded document retrieval in both **Arabic** and **English**.
 
 ---
-
 ## Problem Statement
 
 Public transit passengers frequently encounter friction across fragmented support channels:
