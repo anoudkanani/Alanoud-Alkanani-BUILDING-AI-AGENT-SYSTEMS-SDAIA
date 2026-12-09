@@ -1,5 +1,5 @@
 
-# Wasil (واصل)
+# Wasil (واصل) with @SDAIAAcademy
 
 **A bilingual (Arabic and English) AI passenger support assistant for Darb public transportation, combining tool execution, Retrieval-Augmented Generation (RAG), and bounded agentic reasoning.**
 
