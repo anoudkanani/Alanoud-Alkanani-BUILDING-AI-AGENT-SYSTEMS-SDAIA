@@ -4,9 +4,7 @@
 **A bilingual (Arabic and English) AI passenger support assistant for Darb public transportation, combining tool execution, Retrieval-Augmented Generation (RAG), and bounded agentic reasoning.**
 
 Developed as part of **SDAIA Academy's "Building AI Agent Systems" (AE-203)** training program.
-
 ---
-
 ## Table of Contents
 
 - [Overview](#overview)
