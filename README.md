@@ -65,7 +65,6 @@ Wasil addresses these challenges by interpreting natural-language requests in Ar
 ---
 
 ## System Architecture
-
 Wasil processes every incoming passenger query through a structured, bounded pipeline that separates intent extraction, deterministic tool execution, and evidence-grounded generation:
 
 ```mermaid
